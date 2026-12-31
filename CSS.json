@@ -1,8 +1,32 @@
-[
-  {
-    "device_id": "9294ed1cab90809e",
-    "key": "VIP123",
-    "expirydate": "20-12-2026",
-    "Allowoffline": true
-  }
-]
+{
+  "title": "Device Activation",
+  "subtitle": "Enter your device activation key to unlock full access and continue.",
+  "keyLabel": "Device Activation Key",
+  "hint": "Enter your key here...",
+  "infoText": "Your key is a unique code provided by the admin. Make sure you enter it correctly.",
+  "notice": "",
+  "telegram": "https://t.me/YourChannel",
+  "admin": "https://t.me/YourUsername",
+  "brand": "SagarTech99",
+  "brandTag": "Better Tools • Better Experience",
+  "allowDeviceKey": true,
+  "dateFormat": "YYYY-MM-DD",
+  "timezone": "Asia/Kolkata",
+  "expiredMessage": "Key expire ho gayi hai. Admin se contact karein.",
+  "keys": [
+    {
+      "key": "as1",
+      "deviceId": "",
+      "created": "2026-12-31",
+      "expired": "2027-01-30",
+      "active": true
+    },
+    {
+      "key": "Enter_user_device_id",
+      "deviceId": "",
+      "created": "2026-12-01",
+      "expired": "2026-12-15",
+      "active": true
+    }
+  ]
+}
