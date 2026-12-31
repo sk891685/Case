@@ -11,7 +11,13 @@
   "brandTag": "Better Tools • Better Experience",
   "allowDeviceKey": true,
   "keys": [
-    "SGR-1A2B-3C4D-5E6F-7A8B",
-"9D93-CC7D-0AF6-1B57"
+    {
+      "key": "SGR-1A2B-3C4D-5E6F-7A8B",
+      "expired": "2027-01-30"
+    },
+    {
+      "key": "9D93-CC7D-0AF6-1B57",
+      "expired": "2026-03-30"
+    }
   ]
 }
